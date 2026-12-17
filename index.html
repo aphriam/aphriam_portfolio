@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aphriam C Benoraj | Python Full Stack Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Aphriam C Benoraj, an MCA graduate and Python Full Stack Developer specializing in Python, Django, Django REST Framework, FastAPI, React.js, and relational databases."
+    />
+    <meta
+      name="keywords"
+      content="Aphriam C Benoraj, Python Full Stack Developer, Django Developer, React Developer, MCA Graduate, FastAPI, Portfolio"
+    />
+    <meta name="author" content="Aphriam C Benoraj" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Aphriam C Benoraj | Python Full Stack Developer" />
+    <meta
+      property="og:description"
+      content="MCA graduate and Python Full Stack Developer building practical web applications with Python, Django, Django REST Framework, FastAPI, React.js, and SQL databases."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Aphriam C Benoraj | Python Full Stack Developer"
+    />
+    <meta
+      name="twitter:description"
+      content="MCA graduate and Python Full Stack Developer specializing in backend systems, REST APIs, and responsive React frontends."
+    />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Google Fonts: Space Grotesk, Inter & Playfair Display (italic accents) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;1,400;1,600&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Prevent theme flash before React mounts -->
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('theme');
+          var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (stored === 'dark' || (!stored && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body
+    class="bg-white text-slate-900 antialiased transition-colors duration-300 dark:bg-[#09090d] dark:text-slate-100"
+  >
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
